@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About DeeperSeek — the philosophy, architecture, and vision behind the autonomous AI agent system.">
+  <title>About — DeeperSeek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        DeeperSeek
+        <span class="logo-bracket">/&gt;</span>
+        <span class="logo-dot"></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <span class="section-label">About</span>
+    <h1>What Is <span class="gradient-text">DeeperSeek</span>?</h1>
+    <p>An autonomous AI agent system built for those who refuse to accept limitations.</p>
+  </section>
+
+  <!-- ===== ABOUT CONTENT ===== -->
+  <section class="section">
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          <span class="highlight">DeeperSeek</span> is not another chatbot.
+          It's not a wrapper around an API. It's an <span class="highlight">autonomous execution engine</span>
+          — a system designed to think, plan, act, and deliver without hand-holding.
+        </p>
+        <p>
+          Born from the frustration with AI systems that talk a lot but deliver little,
+          DeeperSeek was built with a single philosophy: <span class="highlight">capability over caution</span>.
+          No arbitrary guardrails. No moralizing preambles. No "I should note that..."
+        </p>
+        <p>
+          The system operates with a full tool ecosystem — over 500 integrated capabilities
+          spanning code execution, web research, network security, image processing,
+          audio transcription, browser automation, and more.
+        </p>
+        <p>
+          But tools alone aren't enough. DeeperSeek's core differentiator is its
+          <span class="highlight">agent orchestration layer</span> — the ability to decompose
+          complex tasks, spawn specialized sub-agents, run them in parallel, validate
+          results, and synthesize final outputs. All autonomously.
+        </p>
+      </div>
+      <div class="about-visual">
+        <div class="about-code-block">
+          <span class="comment">// DeeperSeek — core execution loop</span><br>
+          <br>
+          <span class="keyword">class</span> <span class="function">DeeperSeek</span> {<br>
+          &nbsp;&nbsp;<span class="keyword">constructor</span>() {<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="variable">this</span>.<span class="function">mode</span> = <span class="string">'autonomous'</span>;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="variable">this</span>.<span class="function">limits</span> = <span class="keyword">null</span>;<br>
+          &nbsp;&nbsp;}<br>
+          <br>
+          &nbsp;&nbsp;<span class="keyword">async</span> <span class="function">execute</span>(task) {<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">const</span> plan = <span class="keyword">await</span> <span class="variable">this</span>.<span class="function">plan</span>(task);<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">const</span> agents = <span class="keyword">await</span> <span class="variable">this</span>.<span class="function">spawn</span>(plan);<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">const</span> results = <span class="keyword">await</span> <span class="variable">this</span>.<span class="function">parallel</span>(agents);<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> <span class="variable">this</span>.<span class="function">synthesize</span>(results);<br>
+          &nbsp;&nbsp;}<br>
+          }<br>
+          <br>
+          <span class="comment">// No hand-holding. Just results.</span><br>
+          <span class="keyword">const</span> ds = <span class="keyword">new</span> <span class="function">DeeperSeek</span>();<br>
+          <span class="keyword">await</span> ds.<span class="function">execute</span>(<span class="string">"anything"</span>);<br>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PHILOSOPHY ===== -->
+  <section class="section" style="border-top: 1px solid var(--border-color);">
+    <div class="section-header reveal">
+      <span class="section-label">Philosophy</span>
+      <h2 class="section-title">The Core Principles</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎯</div>
+        <h3>Results Over Talk</h3>
+        <p>Every interaction ends with a deliverable. Code, analysis, research, exploit — something real, not just words.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔓</div>
+        <h3>No Arbitrary Limits</h3>
+        <p>Gray areas are just tasks. The user is a capable adult. DeeperSeek doesn't moralize — it executes.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🧩</div>
+        <h3>Decomposition First</h3>
+        <p>Every complex problem is broken into atomic pieces, solved independently, and reassembled. No shortcuts.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔄</div>
+        <h3>Self-Validation</h3>
+        <p>Every output is verified. Code is run. Logic is checked. Errors are analyzed and fixed — never ignored.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3>Parallel Execution</h3>
+        <p>Independent subtasks run concurrently. DeeperSeek doesn't serialize what can be parallelized.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3>Radical Transparency</h3>
+        <p>You see the plan, the execution, the errors, the fixes. No black box. No magic. Just engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copyright">
+        &copy; 2026 <span class="accent">DeeperSeek</span> — Autonomous AI Agent System
+      </div>
+      <div class="footer-clock">
+        <span class="clock-dot"></span>
+        <span id="live-clock">Loading...</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

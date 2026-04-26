@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DeeperSeek capabilities — full tool ecosystem, agent types, and technical specifications.">
+  <title>Capabilities — DeeperSeek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        DeeperSeek
+        <span class="logo-bracket">/&gt;</span>
+        <span class="logo-dot"></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <span class="section-label">Capabilities</span>
+    <h1>Full <span class="gradient-text">Tool Ecosystem</span></h1>
+    <p>500+ integrated tools organized into specialized domains. Every tool is production-ready.</p>
+  </section>
+
+  <!-- ===== CAPABILITIES GRID ===== -->
+  <section class="section">
+    <div class="features-grid">
+
+      <!-- Code Execution -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">💻</div>
+        <h3>Code Execution</h3>
+        <p>Run Python, JavaScript, Bash, and Node.js in sandboxed environments. Full REPL support for iterative development.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Python</span>
+          <span class="feature-tag">JavaScript</span>
+          <span class="feature-tag">Bash</span>
+          <span class="feature-tag">Node.js</span>
+        </div>
+      </div>
+
+      <!-- Web Research -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🌐</div>
+        <h3>Web Research</h3>
+        <p>Multi-engine search with Google dorking, full-page content extraction, browser automation, and CAPTCHA solving.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Search</span>
+          <span class="feature-tag">Browser Auto</span>
+          <span class="feature-tag">CAPTCHA</span>
+        </div>
+      </div>
+
+      <!-- Network Security -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🛡️</div>
+        <h3>Network Security</h3>
+        <p>Port scanning, DNS recon with zone transfers, directory fuzzing, SQL injection testing, SSL/TLS inspection.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Port Scan</span>
+          <span class="feature-tag">DNS Recon</span>
+          <span class="feature-tag">Dir Fuzz</span>
+          <span class="feature-tag">SQLi Test</span>
+        </div>
+      </div>
+
+      <!-- Image Processing -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🖼️</div>
+        <h3>Image Processing</h3>
+        <p>Multi-source image search, reverse image lookup, editing (resize/crop/filter/compose), and AI-powered analysis.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Search</span>
+          <span class="feature-tag">Edit</span>
+          <span class="feature-tag">Analyze</span>
+          <span class="feature-tag">Reverse</span>
+        </div>
+      </div>
+
+      <!-- Data & Analytics -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3>Data & Analytics</h3>
+        <p>Query CSV, Excel, Parquet, JSON, SQLite. Generate charts (line, bar, scatter, heatmap, pie). Full statistical analysis.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Query</span>
+          <span class="feature-tag">Charts</span>
+          <span class="feature-tag">Stats</span>
+          <span class="feature-tag">DuckDB</span>
+        </div>
+      </div>
+
+      <!-- Audio / Video -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎵</div>
+        <h3>Audio & Video</h3>
+        <p>Transcribe audio/video with Whisper, extract YouTube transcripts with timestamps, translate to any language.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Whisper</span>
+          <span class="feature-tag">Transcribe</span>
+          <span class="feature-tag">YouTube</span>
+        </div>
+      </div>
+
+      <!-- File Management -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">📁</div>
+        <h3>File Management</h3>
+        <p>Read, write, search, move, delete files. Archive creation (zip/tar). PDF generation from markdown or HTML.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Archive</span>
+          <span class="feature-tag">PDF Gen</span>
+          <span class="feature-tag">Search</span>
+        </div>
+      </div>
+
+      <!-- Git & GitHub -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔗</div>
+        <h3>Git & GitHub</h3>
+        <p>Full git operations — clone, commit, push, branch, merge. GitHub API for PRs, issues, file browsing, and releases.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Git Ops</span>
+          <span class="feature-tag">GitHub API</span>
+          <span class="feature-tag">PRs</span>
+        </div>
+      </div>
+
+      <!-- Code Analysis -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔍</div>
+        <h3>Code Analysis</h3>
+        <p>AST-based code search, repository scanning, structural analysis, complexity metrics, and dependency detection.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">AST Search</span>
+          <span class="feature-tag">Scanner</span>
+          <span class="feature-tag">Metrics</span>
+        </div>
+      </div>
+
+      <!-- Memory & Context -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🧠</div>
+        <h3>Memory & Context</h3>
+        <p>Persistent key-value memory with semantic search. Short-term and long-term storage. Cross-session knowledge retention.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Semantic Search</span>
+          <span class="feature-tag">Persistence</span>
+        </div>
+      </div>
+
+      <!-- Agent System -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🤖</div>
+        <h3>Agent Orchestration</h3>
+        <p>Spawn specialized agents (planner, researcher, coder, critic, synthesizer). Parallel async execution with result merging.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Async</span>
+          <span class="feature-tag">Parallel</span>
+          <span class="feature-tag">Validation</span>
+        </div>
+      </div>
+
+      <!-- Web Audit -->
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔎</div>
+        <h3>Web Security Audit</h3>
+        <p>Security headers, CORS misconfigurations, cookie analysis, HTTP methods, open redirects, tech fingerprinting.</p>
+        <div class="feature-tags">
+          <span class="feature-tag">Headers</span>
+          <span class="feature-tag">CORS</span>
+          <span class="feature-tag">Fingerprint</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== AGENT TYPES ===== -->
+  <section class="section" style="border-top: 1px solid var(--border-color);">
+    <div class="section-header reveal">
+      <span class="section-label">Agent Types</span>
+      <h2 class="section-title">Specialized Execution Units</h2>
+      <p class="section-desc">Each agent type is optimized for a specific domain. They work together seamlessly.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">📋</div>
+        <h3>Planner</h3>
+        <p>Deep task decomposition. Breaks complex problems into atomic subtasks with dependency mapping and critical path analysis.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔬</div>
+        <h3>Researcher</h3>
+        <p>Multi-angle web research. Expands queries, cross-references sources, and returns structured dossiers with citations.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚙️</div>
+        <h3>Code Agent</h3>
+        <p>Writes, debugs, refactors, and executes code. Full language support with sandboxed execution and error recovery.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">✅</div>
+        <h3>Critic</h3>
+        <p>Quality scoring and issue detection. Reviews outputs for correctness, completeness, and consistency.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🧐</div>
+        <h3>Socrates</h3>
+        <p>Logic validation and contradiction detection. Checks reasoning chains for fallacies, gaps, and hidden assumptions.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎨</div>
+        <h3>Synthesizer</h3>
+        <p>Final result aggregation. Combines outputs from multiple agents into polished, coherent deliverables.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copyright">
+        &copy; 2026 <span class="accent">DeeperSeek</span> — Autonomous AI Agent System
+      </div>
+      <div class="footer-clock">
+        <span class="clock-dot"></span>
+        <span id="live-clock">Loading...</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
